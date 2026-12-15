@@ -5,20 +5,20 @@
 class NctlAT410 < Formula
   desc "GA releases for the Nirmata CLI to scan and remediate Kubernetes manifests, Terraform, and more!"
   homepage "https://docs.nirmata.io/nctl/"
-  version "4.10.36"
+  version "4.10.37"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://dl.nirmata.io/nctl/nctl_4.10.36/nctl_4.10.36_macos_amd64.zip"
-      sha256 "0689e9a8cd6728f339c4788af5046257f35a5d587513d178b814e1755fc56b0f"
+      url "https://dl.nirmata.io/nctl/nctl_4.10.37/nctl_4.10.37_macos_amd64.zip"
+      sha256 "e3588053d81b6140e2b78973911cbdf50c2065e0b8711cbe74e9e49ccb4458d6"
 
       def install
         bin.install "nctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://dl.nirmata.io/nctl/nctl_4.10.36/nctl_4.10.36_macos_arm64.zip"
-      sha256 "ab1f12c04d6bc3189e2f68a33c5eb0d39bdf866eadcc672a394eb8383ec862ca"
+      url "https://dl.nirmata.io/nctl/nctl_4.10.37/nctl_4.10.37_macos_arm64.zip"
+      sha256 "add960a3057934b799b7aa0cb13ba9a5d7b3cadea47a0357c9691653af4a95af"
 
       def install
         bin.install "nctl"
@@ -28,15 +28,15 @@ class NctlAT410 < Formula
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://dl.nirmata.io/nctl/nctl_4.10.36/nctl_4.10.36_linux_amd64.zip"
-      sha256 "a2bc470830bef540f116008e7b83c8160c733cb4b5e84c2b92f6a911affa732f"
+      url "https://dl.nirmata.io/nctl/nctl_4.10.37/nctl_4.10.37_linux_amd64.zip"
+      sha256 "2fbb509058189779ec6c99cf49574846c66e2a6b54c35e27bbcea7616e8dba52"
       def install
         bin.install "nctl"
       end
     end
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://dl.nirmata.io/nctl/nctl_4.10.36/nctl_4.10.36_linux_arm64.zip"
-      sha256 "6f630afe1aca288bc60d5861f75b4bc53d0ed9f25cb3f3362090bc3beace65bd"
+      url "https://dl.nirmata.io/nctl/nctl_4.10.37/nctl_4.10.37_linux_arm64.zip"
+      sha256 "bae7e7cea246f781243252e07b81057337e10b8001d058dd4b664d03db3e69c8"
       def install
         bin.install "nctl"
       end
