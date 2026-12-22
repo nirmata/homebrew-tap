@@ -5,21 +5,21 @@
 class Ottoflow < Formula
   desc "Kubernetes-native workflow engine CLI"
   homepage "https://github.com/nirmata/ottoflow"
-  version "0.1.2"
+  version "0.1.3"
   license "BUSL-1.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nirmata/ottoflow/releases/download/v0.1.2/ottoflow_0.1.2_darwin_amd64.tar.gz"
-      sha256 "b0d240679784790bed61a2da8add3e3570ad9247ad3fb608b1aeebd590bd6782"
+      url "https://github.com/nirmata/ottoflow/releases/download/v0.1.3/ottoflow_0.1.3_darwin_amd64.tar.gz"
+      sha256 "187643d9be234b5ccfa34631ec22909e199c34dbaf2431d593d727a5b626ac96"
 
       define_method(:install) do
         bin.install "ottoflow"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nirmata/ottoflow/releases/download/v0.1.2/ottoflow_0.1.2_darwin_arm64.tar.gz"
-      sha256 "4c5367b32d4ca1a984259e970da25b48eb07562ff7cf0189ffde62005343bdd2"
+      url "https://github.com/nirmata/ottoflow/releases/download/v0.1.3/ottoflow_0.1.3_darwin_arm64.tar.gz"
+      sha256 "afe73a5c7def81b4e1713404a46ac909b32c5af9b0682dac4020bc12e8af0f21"
 
       define_method(:install) do
         bin.install "ottoflow"
@@ -29,15 +29,15 @@ class Ottoflow < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nirmata/ottoflow/releases/download/v0.1.2/ottoflow_0.1.2_linux_amd64.tar.gz"
-      sha256 "650a466871979e9cd47cf125ad8d65b4ce0067b99c9e09e702340a63ed5a6dc1"
+      url "https://github.com/nirmata/ottoflow/releases/download/v0.1.3/ottoflow_0.1.3_linux_amd64.tar.gz"
+      sha256 "34fc3ee3c1ec58f4b9cbacb72bc8e35eb6cc52f3b8ce39aaa650d395d7db83f8"
       define_method(:install) do
         bin.install "ottoflow"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nirmata/ottoflow/releases/download/v0.1.2/ottoflow_0.1.2_linux_arm64.tar.gz"
-      sha256 "8cf0f4996411daff9a940796e3323a892e0dd65d08d4578d1c5367fbf11979e6"
+      url "https://github.com/nirmata/ottoflow/releases/download/v0.1.3/ottoflow_0.1.3_linux_arm64.tar.gz"
+      sha256 "1bfc52dde816e7341637efe8e30a7a433233ebd9e316f7c0797b675a5eafccb0"
       define_method(:install) do
         bin.install "ottoflow"
       end
